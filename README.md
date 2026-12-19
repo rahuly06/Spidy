@@ -7,6 +7,10 @@ An agent learns to reach a goal while avoiding hazardous cells in a custom Gymna
 | Tabular Q-learning | Updates a value for each state and action | [Interactive notebook](Q%20Learning/test.ipynb) |
 | Deep Q-network | Uses a neural network and replay buffer | [Experiment driver](DQN/test.py) and [training code](DQN/train.py) |
 
+## Missing rendering assets
+
+Both environments load images during initialization, even with rendering disabled. The current checkout lacks `Gwen Stacy.png`, `Lizard.png` and `Mysterio.png`. Supply your own PNG files with those names in each experiment directory before running the steps below. Without them, initialization stops with a file error.
+
 ## Run the tabular experiment
 
 From the repository root in an activated Python environment, run
